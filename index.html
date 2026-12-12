@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf7">
+  <meta name="description" content="오늘단백의 식단 기록, AI 분석, 개인정보 보관과 삭제 방법을 안내합니다.">
+  <title>개인정보 처리방침 · 오늘단백</title>
+  <style>
+    * { box-sizing: border-box }
+    html { scroll-padding-top: 1.5rem }
+    body { margin: 0; color: #30443e; background: #f7faf7; font: 1rem/1.8 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: anywhere }
+    main { max-width: 47rem; margin: auto; padding: 2rem clamp(1.2rem, 5vw, 3rem) }
+    header, footer, .brand { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap }
+    header, footer { justify-content: space-between; color: #52685f; font-size: .9rem }
+    .brand { font-weight: 800; font-size: 1.15rem; color: #134c35 }
+    h1, h2, strong, dt { color: #102f25; letter-spacing: -.035em }
+    h1 { margin: 3rem 0 .8rem; line-height: 1.3; font-size: clamp(1.8rem, 6vw, 2.65rem) }
+    h2 { font-size: 1.28rem; line-height: 1.5; margin: 0 0 1rem }
+    h2 span { color: #127049; margin-right: .7rem; font-size: .95rem; font-variant-numeric: tabular-nums }
+    p, dl { margin: .7rem 0 }
+    a { color: #076642; text-underline-offset: .23em }
+    a:focus-visible { outline: 3px solid #148454; outline-offset: 3px }
+    nav { display: grid; grid-template-columns: repeat(2, 1fr); gap: .25rem 1rem; background: #e4f3e9; border-radius: 1rem; padding: 1rem 1.4rem; margin: 1.75rem 0 .5rem }
+    nav a { padding: .4rem 0; font-weight: 650; font-size: .94rem; text-decoration: none }
+    nav a:hover { text-decoration: underline }
+    section { padding: 2rem 0; border-bottom: 1px solid #d6e4db }
+    dt { font-weight: 700; margin-top: 1rem }
+    dd { margin: .2rem 0 0 }
+    footer { padding: 1.5rem 0 }
+    @media (max-width: 30rem) { nav { grid-template-columns: 1fr } h1 { margin-top: 2rem } }
+    @media print { nav, footer { display: none } body { background: white } h2, dt { break-after: avoid } }
+  </style>
+</head>
+<body>
+  <main id="top">
+    <header>
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="11" fill="#126a44"/>
+          <path fill="#aff3aa" d="M17 16C9 16 9 9 9 9c6 0 8 3 8 7m2 0c0-7 5-10 9-10 0 6-3 10-9 10"/>
+          <path fill="white" d="M6 18h24c-1 6-5 10-12 10S7 24 6 18"/>
+        </svg>
+        오늘단백
+      </div>
+      <time datetime="2026-12-12">2026년 12월 12일 작성</time>
+    </header>
+    <h1>개인정보 처리방침</h1>
+    <p>오늘단백은 회원가입 없이 사용할 수 있습니다. 식단과 목표는 기기에 저장합니다. AI 분석을 이용하면 음식 인식에 필요한 텍스트나 사진, 메모가 외부 서버로 전송됩니다.</p>
+    <p><strong>출시 전 안내</strong> 이 문서는 테스트 준비 단계의 처리방침입니다. 정식 시행일과 외부 서비스의 처리 국가, 운영 로그 보관 기간은 확정 후 이 페이지에 안내합니다.</p>
+    <nav aria-label="목차">
+      <a href="#device">01　기기에 저장하는 정보</a>
+      <a href="#analysis">02　AI 분석과 외부 전송</a>
+      <a href="#retention">03　서버 기록과 보관 기간</a>
+      <a href="#delete">04　백업과 삭제 방법</a>
+      <a href="#contact">05　이용자 권리와 문의</a>
+      <a href="#updates">06　적용 대상과 변경 안내</a>
+    </nav>
+    <section id="device">
+      <h2><span>01</span>기기에 저장하는 정보</h2>
+      <dl>
+        <dt>프로필과 영양 목표</dt>
+        <dd>닉네임, 체중, 식단 관리 목적과 영양 목표를 프로필 표시와 목표 달성률 계산에 사용합니다.</dd>
+        <dt>식사 기록</dt>
+        <dd>식사 일시, 음식명, 섭취량, 영양정보, 입력한 문구, 사진과 메모를 식단 기록과 일별 결산, 통계에 사용합니다.</dd>
+        <dt>맞춤 설정과 권한</dt>
+        <dd>내 음식과 내 프로틴 정보는 반복 입력에 사용합니다. 카메라와 사진 권한은 식사 사진을 촬영하거나 선택할 때, 알림 권한은 설정한 시간에 결산 알림을 보낼 때 사용합니다. 권한은 기기 설정에서 변경할 수 있습니다.</dd>
+      </dl>
+      <p>홈 화면에 위젯을 추가하면 단백질 섭취량과 목표 정보가 표시될 수 있습니다.</p>
+    </section>
+    <section id="analysis">
+      <h2><span>02</span>AI 분석과 외부 전송</h2>
+      <p><strong>텍스트 기록</strong>은 기기에서 먼저 분석합니다. 음식 데이터베이스에서 찾지 못한 항목이 있으면 해당 부분의 입력 문구가 자동으로 전송될 수 있습니다.</p>
+      <p><strong>사진 분석</strong>을 시작하면 식사 사진과 함께 입력한 메모를 전송합니다. 얼굴이나 이름 등 음식 분석에 필요하지 않은 정보는 사진과 메모에서 제외해 주세요.</p>
+      <p>외부 전송을 원하지 않으면 <strong>음식 검색 또는 직접 입력</strong>으로 기록할 수 있습니다.</p>
+      <dl>
+        <dt>Supabase</dt>
+        <dd>분석 요청을 접수하고 임시 세션을 발급합니다. 운영체제 종류, 언어 설정, 세션 토큰과 요청 식별자 등을 처리해 이용 한도를 적용하고 중복 요청을 방지합니다.</dd>
+        <dt>OpenAI</dt>
+        <dd>Supabase 서버가 분석할 텍스트 또는 사진과 메모를 OpenAI API로 보내 음식명과 양, 단위를 추정합니다. 기기에 저장된 식단 전체나 프로필을 첨부하지 않습니다.</dd>
+      </dl>
+      <p>이 과정에서 정보가 국외에서 처리될 수 있습니다. 오늘단백에 적용되는 업체별 처리 지역과 보관 조건은 확인 중입니다.</p>
+    </section>
+    <section id="retention">
+      <h2><span>03</span>서버 기록과 보관 기간</h2>
+      <p>앱은 임시 세션 토큰을 기기의 보안 저장소에 보관합니다. 오늘단백 서버의 세션 및 요청 테이블에는 토큰 원문 대신 해시값을 기록하며, 분석에 입력한 문구나 사진 원본은 이 테이블에 저장하지 않습니다.</p>
+      <dl>
+        <dt>세션 정보</dt>
+        <dd>토큰 해시값과 발급·만료 시각을 기록합니다. 세션은 발급 후 7일간 유효하며, 만료 후 새 세션을 발급할 때 삭제합니다.</dd>
+        <dt>분석 결과와 오류 응답</dt>
+        <dd>재시도에 대비해 보관하며, 요청 후 10분이 지나고 다음 유효한 분석 요청이 들어올 때 삭제합니다.</dd>
+        <dt>요청 내역</dt>
+        <dd>토큰 해시값, 요청 식별자, 종류와 시각은 요청 후 32일이 지나고 다음 유효한 분석 요청이 들어올 때 삭제합니다.</dd>
+      </dl>
+      <p>후속 요청이 없으면 위 기간이 지나도 기록이 남을 수 있습니다.</p>
+      <p>오늘단백은 OpenAI API의 응답 저장 옵션을 끕니다. <a href="https://developers.openai.com/api/docs/guides/your-data/">OpenAI의 기본 정책</a>에 따르면 별도의 오남용 방지 로그에는 입력과 출력이 포함될 수 있으며 최대 30일간 보관됩니다. 법적 의무나 안전상 필요한 경우 더 오래 보관될 수 있습니다.</p>
+    </section>
+    <section id="delete">
+      <h2><span>04</span>백업과 삭제 방법</h2>
+      <p>기기 내 기록은 직접 삭제할 때까지 보관합니다. 개별 식사는 상세 화면에서 수정하거나 삭제할 수 있습니다. 식단, 사진, 목표와 설정을 한꺼번에 지우려면 <strong>내 정보 → 데이터 관리 → 전체 기록 삭제</strong>를 선택하세요. 기기에서 지워도 서버 요청 기록은 별도 일정에 따라 정리됩니다.</p>
+      <p>내보낸 백업 파일에는 체중, 목표, 식단과 설정 등이 포함되며 사진 파일은 포함되지 않습니다. 공유한 백업 사본이나 기기 사진 보관함의 원본은 각 저장 위치에서 따로 삭제해 주세요.</p>
+    </section>
+    <section id="contact">
+      <h2><span>05</span>이용자 권리와 문의</h2>
+      <p>개인정보 열람, 정정, 삭제, 처리정지나 동의 철회는 아래 이메일로 요청할 수 있습니다. 기기에만 저장된 기록은 운영자가 원격으로 열람할 수 없습니다.</p>
+      <p><strong>운영자 및 개인정보 보호 담당자</strong>　박진우<br>
+        <a href="mailto:somes03@naver.com">somes03@naver.com</a></p>
+      <p>문의에 답변하고 오류를 확인하기 위해 발신 이메일, 문의 내용, 앱 버전과 첨부 자료를 사용합니다. 최종 답변 후 30일 동안 후속 문의에 대비해 보관한 뒤 삭제합니다. 법령상 보관 의무가 있는 정보는 해당 기간 동안 별도로 보관한 뒤 삭제합니다.</p>
+    </section>
+    <section id="updates">
+      <h2><span>06</span>적용 대상과 변경 안내</h2>
+      <p>오늘단백은 만 14세 이상을 대상으로 합니다. 만 14세 미만 아동의 개인정보가 전달된 사실을 확인하면 삭제 등 필요한 조치를 합니다.</p>
+      <p>처리방침이 변경되면 변경 내용과 적용일을 앱 또는 이 페이지에 안내합니다.</p>
+    </section>
+    <footer>오늘단백 <a href="#top">맨 위로 ↑</a></footer>
+  </main>
+</body>
+</html>
